@@ -1,0 +1,3 @@
+Musterbetrieb (Demo)
+Wände streichen | 12,5 | 18
+Sockelleisten montieren | 8 | 7,50

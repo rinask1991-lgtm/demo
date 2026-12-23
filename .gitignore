@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/invoice.py
+!/test_invoice.py
+!/requirements.txt
+!/example.txt
+!/README.md
+!/LICENSE
+!/layout.xlsx
